@@ -1,0 +1,17 @@
+/home/Koni/Mycode/Cpprgram/code/build/CMakeFiles/edit_cache.dir
+/home/Koni/Mycode/Cpprgram/code/build/CMakeFiles/rebuild_cache.dir
+/home/Koni/Mycode/Cpprgram/code/build/thread/CMakeFiles/qthread_demo.dir
+/home/Koni/Mycode/Cpprgram/code/build/thread/CMakeFiles/edit_cache.dir
+/home/Koni/Mycode/Cpprgram/code/build/thread/CMakeFiles/rebuild_cache.dir
+/home/Koni/Mycode/Cpprgram/code/build/thread/CMakeFiles/qthread_demo_autogen_timestamp_deps.dir
+/home/Koni/Mycode/Cpprgram/code/build/thread/CMakeFiles/qthread_demo_autogen.dir
+/home/Koni/Mycode/Cpprgram/code/build/modbus_rtu/CMakeFiles/modbus_rtu_demo.dir
+/home/Koni/Mycode/Cpprgram/code/build/modbus_rtu/CMakeFiles/edit_cache.dir
+/home/Koni/Mycode/Cpprgram/code/build/modbus_rtu/CMakeFiles/rebuild_cache.dir
+/home/Koni/Mycode/Cpprgram/code/build/modbus_rtu/CMakeFiles/modbus_rtu_demo_autogen_timestamp_deps.dir
+/home/Koni/Mycode/Cpprgram/code/build/modbus_rtu/CMakeFiles/modbus_rtu_demo_autogen.dir
+/home/Koni/Mycode/Cpprgram/code/build/modbus_tcp/CMakeFiles/modbus_tcp_demo.dir
+/home/Koni/Mycode/Cpprgram/code/build/modbus_tcp/CMakeFiles/edit_cache.dir
+/home/Koni/Mycode/Cpprgram/code/build/modbus_tcp/CMakeFiles/rebuild_cache.dir
+/home/Koni/Mycode/Cpprgram/code/build/modbus_tcp/CMakeFiles/modbus_tcp_demo_autogen_timestamp_deps.dir
+/home/Koni/Mycode/Cpprgram/code/build/modbus_tcp/CMakeFiles/modbus_tcp_demo_autogen.dir

@@ -1,0 +1,62 @@
+[
+{
+  "directory": "/home/Koni/Mycode/Cpprgram/code/build/thread",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/home/Koni/Mycode/Cpprgram/code/build/thread/qthread_demo_autogen/include -isystem /usr/include/qt6/QtWidgets -isystem /usr/include/qt6 -isystem /usr/include/qt6/QtCore -isystem /usr/lib/qt6/mkspecs/linux-g++ -isystem /usr/include/qt6/QtGui -std=gnu++17 -mno-direct-extern-access -o CMakeFiles/qthread_demo.dir/qthread_demo_autogen/mocs_compilation.cpp.o -c /home/Koni/Mycode/Cpprgram/code/build/thread/qthread_demo_autogen/mocs_compilation.cpp",
+  "file": "/home/Koni/Mycode/Cpprgram/code/build/thread/qthread_demo_autogen/mocs_compilation.cpp",
+  "output": "thread/CMakeFiles/qthread_demo.dir/qthread_demo_autogen/mocs_compilation.cpp.o"
+},
+{
+  "directory": "/home/Koni/Mycode/Cpprgram/code/build/thread",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/home/Koni/Mycode/Cpprgram/code/build/thread/qthread_demo_autogen/include -isystem /usr/include/qt6/QtWidgets -isystem /usr/include/qt6 -isystem /usr/include/qt6/QtCore -isystem /usr/lib/qt6/mkspecs/linux-g++ -isystem /usr/include/qt6/QtGui -std=gnu++17 -mno-direct-extern-access -o CMakeFiles/qthread_demo.dir/main.cpp.o -c /home/Koni/Mycode/Cpprgram/code/thread/main.cpp",
+  "file": "/home/Koni/Mycode/Cpprgram/code/thread/main.cpp",
+  "output": "thread/CMakeFiles/qthread_demo.dir/main.cpp.o"
+},
+{
+  "directory": "/home/Koni/Mycode/Cpprgram/code/build/thread",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/home/Koni/Mycode/Cpprgram/code/build/thread/qthread_demo_autogen/include -isystem /usr/include/qt6/QtWidgets -isystem /usr/include/qt6 -isystem /usr/include/qt6/QtCore -isystem /usr/lib/qt6/mkspecs/linux-g++ -isystem /usr/include/qt6/QtGui -std=gnu++17 -mno-direct-extern-access -o CMakeFiles/qthread_demo.dir/worker.cpp.o -c /home/Koni/Mycode/Cpprgram/code/thread/worker.cpp",
+  "file": "/home/Koni/Mycode/Cpprgram/code/thread/worker.cpp",
+  "output": "thread/CMakeFiles/qthread_demo.dir/worker.cpp.o"
+},
+{
+  "directory": "/home/Koni/Mycode/Cpprgram/code/build/modbus_rtu",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_SERIALPORT_LIB -DQT_WIDGETS_LIB -I/home/Koni/Mycode/Cpprgram/code/build/modbus_rtu/modbus_rtu_demo_autogen/include -isystem /usr/include/qt6/QtWidgets -isystem /usr/include/qt6 -isystem /usr/include/qt6/QtCore -isystem /usr/lib/qt6/mkspecs/linux-g++ -isystem /usr/include/qt6/QtGui -isystem /usr/include/qt6/QtSerialPort -std=gnu++17 -mno-direct-extern-access -o CMakeFiles/modbus_rtu_demo.dir/modbus_rtu_demo_autogen/mocs_compilation.cpp.o -c /home/Koni/Mycode/Cpprgram/code/build/modbus_rtu/modbus_rtu_demo_autogen/mocs_compilation.cpp",
+  "file": "/home/Koni/Mycode/Cpprgram/code/build/modbus_rtu/modbus_rtu_demo_autogen/mocs_compilation.cpp",
+  "output": "modbus_rtu/CMakeFiles/modbus_rtu_demo.dir/modbus_rtu_demo_autogen/mocs_compilation.cpp.o"
+},
+{
+  "directory": "/home/Koni/Mycode/Cpprgram/code/build/modbus_rtu",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_SERIALPORT_LIB -DQT_WIDGETS_LIB -I/home/Koni/Mycode/Cpprgram/code/build/modbus_rtu/modbus_rtu_demo_autogen/include -isystem /usr/include/qt6/QtWidgets -isystem /usr/include/qt6 -isystem /usr/include/qt6/QtCore -isystem /usr/lib/qt6/mkspecs/linux-g++ -isystem /usr/include/qt6/QtGui -isystem /usr/include/qt6/QtSerialPort -std=gnu++17 -mno-direct-extern-access -o CMakeFiles/modbus_rtu_demo.dir/main.cpp.o -c /home/Koni/Mycode/Cpprgram/code/modbus_rtu/main.cpp",
+  "file": "/home/Koni/Mycode/Cpprgram/code/modbus_rtu/main.cpp",
+  "output": "modbus_rtu/CMakeFiles/modbus_rtu_demo.dir/main.cpp.o"
+},
+{
+  "directory": "/home/Koni/Mycode/Cpprgram/code/build/modbus_rtu",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_SERIALPORT_LIB -DQT_WIDGETS_LIB -I/home/Koni/Mycode/Cpprgram/code/build/modbus_rtu/modbus_rtu_demo_autogen/include -isystem /usr/include/qt6/QtWidgets -isystem /usr/include/qt6 -isystem /usr/include/qt6/QtCore -isystem /usr/lib/qt6/mkspecs/linux-g++ -isystem /usr/include/qt6/QtGui -isystem /usr/include/qt6/QtSerialPort -std=gnu++17 -mno-direct-extern-access -o CMakeFiles/modbus_rtu_demo.dir/modbus_rtu.cpp.o -c /home/Koni/Mycode/Cpprgram/code/modbus_rtu/modbus_rtu.cpp",
+  "file": "/home/Koni/Mycode/Cpprgram/code/modbus_rtu/modbus_rtu.cpp",
+  "output": "modbus_rtu/CMakeFiles/modbus_rtu_demo.dir/modbus_rtu.cpp.o"
+},
+{
+  "directory": "/home/Koni/Mycode/Cpprgram/code/build/modbus_tcp",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_PRINTSUPPORT_LIB -DQT_WIDGETS_LIB -I/home/Koni/Mycode/Cpprgram/code/build/modbus_tcp/modbus_tcp_demo_autogen/include -isystem /usr/include/qt6/QtWidgets -isystem /usr/include/qt6 -isystem /usr/include/qt6/QtCore -isystem /usr/lib/qt6/mkspecs/linux-g++ -isystem /usr/include/qt6/QtGui -isystem /usr/include/qt6/QtNetwork -isystem /usr/include/qt6/QtPrintSupport -std=gnu++17 -mno-direct-extern-access -o CMakeFiles/modbus_tcp_demo.dir/modbus_tcp_demo_autogen/mocs_compilation.cpp.o -c /home/Koni/Mycode/Cpprgram/code/build/modbus_tcp/modbus_tcp_demo_autogen/mocs_compilation.cpp",
+  "file": "/home/Koni/Mycode/Cpprgram/code/build/modbus_tcp/modbus_tcp_demo_autogen/mocs_compilation.cpp",
+  "output": "modbus_tcp/CMakeFiles/modbus_tcp_demo.dir/modbus_tcp_demo_autogen/mocs_compilation.cpp.o"
+},
+{
+  "directory": "/home/Koni/Mycode/Cpprgram/code/build/modbus_tcp",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_PRINTSUPPORT_LIB -DQT_WIDGETS_LIB -I/home/Koni/Mycode/Cpprgram/code/build/modbus_tcp/modbus_tcp_demo_autogen/include -isystem /usr/include/qt6/QtWidgets -isystem /usr/include/qt6 -isystem /usr/include/qt6/QtCore -isystem /usr/lib/qt6/mkspecs/linux-g++ -isystem /usr/include/qt6/QtGui -isystem /usr/include/qt6/QtNetwork -isystem /usr/include/qt6/QtPrintSupport -std=gnu++17 -mno-direct-extern-access -o CMakeFiles/modbus_tcp_demo.dir/main.cpp.o -c /home/Koni/Mycode/Cpprgram/code/modbus_tcp/main.cpp",
+  "file": "/home/Koni/Mycode/Cpprgram/code/modbus_tcp/main.cpp",
+  "output": "modbus_tcp/CMakeFiles/modbus_tcp_demo.dir/main.cpp.o"
+},
+{
+  "directory": "/home/Koni/Mycode/Cpprgram/code/build/modbus_tcp",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_PRINTSUPPORT_LIB -DQT_WIDGETS_LIB -I/home/Koni/Mycode/Cpprgram/code/build/modbus_tcp/modbus_tcp_demo_autogen/include -isystem /usr/include/qt6/QtWidgets -isystem /usr/include/qt6 -isystem /usr/include/qt6/QtCore -isystem /usr/lib/qt6/mkspecs/linux-g++ -isystem /usr/include/qt6/QtGui -isystem /usr/include/qt6/QtNetwork -isystem /usr/include/qt6/QtPrintSupport -std=gnu++17 -mno-direct-extern-access -o CMakeFiles/modbus_tcp_demo.dir/modbus_tcp.cpp.o -c /home/Koni/Mycode/Cpprgram/code/modbus_tcp/modbus_tcp.cpp",
+  "file": "/home/Koni/Mycode/Cpprgram/code/modbus_tcp/modbus_tcp.cpp",
+  "output": "modbus_tcp/CMakeFiles/modbus_tcp_demo.dir/modbus_tcp.cpp.o"
+},
+{
+  "directory": "/home/Koni/Mycode/Cpprgram/code/build/modbus_tcp",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_PRINTSUPPORT_LIB -DQT_WIDGETS_LIB -I/home/Koni/Mycode/Cpprgram/code/build/modbus_tcp/modbus_tcp_demo_autogen/include -isystem /usr/include/qt6/QtWidgets -isystem /usr/include/qt6 -isystem /usr/include/qt6/QtCore -isystem /usr/lib/qt6/mkspecs/linux-g++ -isystem /usr/include/qt6/QtGui -isystem /usr/include/qt6/QtNetwork -isystem /usr/include/qt6/QtPrintSupport -std=gnu++17 -mno-direct-extern-access -o CMakeFiles/modbus_tcp_demo.dir/qcustomplot.cpp.o -c /home/Koni/Mycode/Cpprgram/code/modbus_tcp/qcustomplot.cpp",
+  "file": "/home/Koni/Mycode/Cpprgram/code/modbus_tcp/qcustomplot.cpp",
+  "output": "modbus_tcp/CMakeFiles/modbus_tcp_demo.dir/qcustomplot.cpp.o"
+}
+]

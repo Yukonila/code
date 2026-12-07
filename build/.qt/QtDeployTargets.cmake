@@ -1,0 +1,7 @@
+set(__QT_DEPLOY_TARGETS "qthread_demo;modbus_rtu_demo;modbus_tcp_demo")
+set(__QT_DEPLOY_TARGET_qthread_demo_FILE "/home/Koni/Mycode/Cpprgram/code/bin/qthread_demo")
+set(__QT_DEPLOY_TARGET_qthread_demo_TYPE EXECUTABLE)
+set(__QT_DEPLOY_TARGET_modbus_rtu_demo_FILE "/home/Koni/Mycode/Cpprgram/code/bin/modbus_rtu_demo")
+set(__QT_DEPLOY_TARGET_modbus_rtu_demo_TYPE EXECUTABLE)
+set(__QT_DEPLOY_TARGET_modbus_tcp_demo_FILE "/home/Koni/Mycode/Cpprgram/code/bin/modbus_tcp_demo")
+set(__QT_DEPLOY_TARGET_modbus_tcp_demo_TYPE EXECUTABLE)
