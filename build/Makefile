@@ -234,6 +234,84 @@ modbus_tcp_demo_autogen/fast:
 .PHONY : modbus_tcp_demo_autogen/fast
 
 #=============================================================================
+# Target rules for targets named mqtt_demo
+
+# Build rule for target.
+mqtt_demo: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 mqtt_demo
+.PHONY : mqtt_demo
+
+# fast build rule for target.
+mqtt_demo/fast:
+	$(MAKE) $(MAKESILENT) -f mqtt/CMakeFiles/mqtt_demo.dir/build.make mqtt/CMakeFiles/mqtt_demo.dir/build
+.PHONY : mqtt_demo/fast
+
+#=============================================================================
+# Target rules for targets named mqtt_demo_autogen_timestamp_deps
+
+# Build rule for target.
+mqtt_demo_autogen_timestamp_deps: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 mqtt_demo_autogen_timestamp_deps
+.PHONY : mqtt_demo_autogen_timestamp_deps
+
+# fast build rule for target.
+mqtt_demo_autogen_timestamp_deps/fast:
+	$(MAKE) $(MAKESILENT) -f mqtt/CMakeFiles/mqtt_demo_autogen_timestamp_deps.dir/build.make mqtt/CMakeFiles/mqtt_demo_autogen_timestamp_deps.dir/build
+.PHONY : mqtt_demo_autogen_timestamp_deps/fast
+
+#=============================================================================
+# Target rules for targets named mqtt_demo_autogen
+
+# Build rule for target.
+mqtt_demo_autogen: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 mqtt_demo_autogen
+.PHONY : mqtt_demo_autogen
+
+# fast build rule for target.
+mqtt_demo_autogen/fast:
+	$(MAKE) $(MAKESILENT) -f mqtt/CMakeFiles/mqtt_demo_autogen.dir/build.make mqtt/CMakeFiles/mqtt_demo_autogen.dir/build
+.PHONY : mqtt_demo_autogen/fast
+
+#=============================================================================
+# Target rules for targets named qpainter_demo
+
+# Build rule for target.
+qpainter_demo: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 qpainter_demo
+.PHONY : qpainter_demo
+
+# fast build rule for target.
+qpainter_demo/fast:
+	$(MAKE) $(MAKESILENT) -f qpainter/CMakeFiles/qpainter_demo.dir/build.make qpainter/CMakeFiles/qpainter_demo.dir/build
+.PHONY : qpainter_demo/fast
+
+#=============================================================================
+# Target rules for targets named qpainter_demo_autogen_timestamp_deps
+
+# Build rule for target.
+qpainter_demo_autogen_timestamp_deps: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 qpainter_demo_autogen_timestamp_deps
+.PHONY : qpainter_demo_autogen_timestamp_deps
+
+# fast build rule for target.
+qpainter_demo_autogen_timestamp_deps/fast:
+	$(MAKE) $(MAKESILENT) -f qpainter/CMakeFiles/qpainter_demo_autogen_timestamp_deps.dir/build.make qpainter/CMakeFiles/qpainter_demo_autogen_timestamp_deps.dir/build
+.PHONY : qpainter_demo_autogen_timestamp_deps/fast
+
+#=============================================================================
+# Target rules for targets named qpainter_demo_autogen
+
+# Build rule for target.
+qpainter_demo_autogen: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 qpainter_demo_autogen
+.PHONY : qpainter_demo_autogen
+
+# fast build rule for target.
+qpainter_demo_autogen/fast:
+	$(MAKE) $(MAKESILENT) -f qpainter/CMakeFiles/qpainter_demo_autogen.dir/build.make qpainter/CMakeFiles/qpainter_demo_autogen.dir/build
+.PHONY : qpainter_demo_autogen/fast
+
+#=============================================================================
 # Convenience rules to build test dependencies.
 
 # Build the dependencies of a test.
@@ -253,10 +331,16 @@ help:
 	@echo "... modbus_rtu_demo_autogen_timestamp_deps"
 	@echo "... modbus_tcp_demo_autogen"
 	@echo "... modbus_tcp_demo_autogen_timestamp_deps"
+	@echo "... mqtt_demo_autogen"
+	@echo "... mqtt_demo_autogen_timestamp_deps"
+	@echo "... qpainter_demo_autogen"
+	@echo "... qpainter_demo_autogen_timestamp_deps"
 	@echo "... qthread_demo_autogen"
 	@echo "... qthread_demo_autogen_timestamp_deps"
 	@echo "... modbus_rtu_demo"
 	@echo "... modbus_tcp_demo"
+	@echo "... mqtt_demo"
+	@echo "... qpainter_demo"
 	@echo "... qthread_demo"
 .PHONY : help
 

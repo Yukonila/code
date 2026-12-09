@@ -58,5 +58,41 @@
   "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_PRINTSUPPORT_LIB -DQT_WIDGETS_LIB -I/home/Koni/Mycode/Cpprgram/code/build/modbus_tcp/modbus_tcp_demo_autogen/include -isystem /usr/include/qt6/QtWidgets -isystem /usr/include/qt6 -isystem /usr/include/qt6/QtCore -isystem /usr/lib/qt6/mkspecs/linux-g++ -isystem /usr/include/qt6/QtGui -isystem /usr/include/qt6/QtNetwork -isystem /usr/include/qt6/QtPrintSupport -std=gnu++17 -mno-direct-extern-access -o CMakeFiles/modbus_tcp_demo.dir/qcustomplot.cpp.o -c /home/Koni/Mycode/Cpprgram/code/modbus_tcp/qcustomplot.cpp",
   "file": "/home/Koni/Mycode/Cpprgram/code/modbus_tcp/qcustomplot.cpp",
   "output": "modbus_tcp/CMakeFiles/modbus_tcp_demo.dir/qcustomplot.cpp.o"
+},
+{
+  "directory": "/home/Koni/Mycode/Cpprgram/code/build/mqtt",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_MQTT_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/home/Koni/Mycode/Cpprgram/code/build/mqtt/mqtt_demo_autogen/include -isystem /usr/include/qt6/QtWidgets -isystem /usr/include/qt6 -isystem /usr/include/qt6/QtCore -isystem /usr/lib/qt6/mkspecs/linux-g++ -isystem /usr/include/qt6/QtGui -isystem /usr/include/qt6/QtMqtt -isystem /usr/include/qt6/QtNetwork -std=gnu++17 -mno-direct-extern-access -o CMakeFiles/mqtt_demo.dir/mqtt_demo_autogen/mocs_compilation.cpp.o -c /home/Koni/Mycode/Cpprgram/code/build/mqtt/mqtt_demo_autogen/mocs_compilation.cpp",
+  "file": "/home/Koni/Mycode/Cpprgram/code/build/mqtt/mqtt_demo_autogen/mocs_compilation.cpp",
+  "output": "mqtt/CMakeFiles/mqtt_demo.dir/mqtt_demo_autogen/mocs_compilation.cpp.o"
+},
+{
+  "directory": "/home/Koni/Mycode/Cpprgram/code/build/mqtt",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_MQTT_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/home/Koni/Mycode/Cpprgram/code/build/mqtt/mqtt_demo_autogen/include -isystem /usr/include/qt6/QtWidgets -isystem /usr/include/qt6 -isystem /usr/include/qt6/QtCore -isystem /usr/lib/qt6/mkspecs/linux-g++ -isystem /usr/include/qt6/QtGui -isystem /usr/include/qt6/QtMqtt -isystem /usr/include/qt6/QtNetwork -std=gnu++17 -mno-direct-extern-access -o CMakeFiles/mqtt_demo.dir/main.cpp.o -c /home/Koni/Mycode/Cpprgram/code/mqtt/main.cpp",
+  "file": "/home/Koni/Mycode/Cpprgram/code/mqtt/main.cpp",
+  "output": "mqtt/CMakeFiles/mqtt_demo.dir/main.cpp.o"
+},
+{
+  "directory": "/home/Koni/Mycode/Cpprgram/code/build/mqtt",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_MQTT_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/home/Koni/Mycode/Cpprgram/code/build/mqtt/mqtt_demo_autogen/include -isystem /usr/include/qt6/QtWidgets -isystem /usr/include/qt6 -isystem /usr/include/qt6/QtCore -isystem /usr/lib/qt6/mkspecs/linux-g++ -isystem /usr/include/qt6/QtGui -isystem /usr/include/qt6/QtMqtt -isystem /usr/include/qt6/QtNetwork -std=gnu++17 -mno-direct-extern-access -o CMakeFiles/mqtt_demo.dir/mqtt_client.cpp.o -c /home/Koni/Mycode/Cpprgram/code/mqtt/mqtt_client.cpp",
+  "file": "/home/Koni/Mycode/Cpprgram/code/mqtt/mqtt_client.cpp",
+  "output": "mqtt/CMakeFiles/mqtt_demo.dir/mqtt_client.cpp.o"
+},
+{
+  "directory": "/home/Koni/Mycode/Cpprgram/code/build/qpainter",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/home/Koni/Mycode/Cpprgram/code/build/qpainter/qpainter_demo_autogen/include -isystem /usr/include/qt6/QtWidgets -isystem /usr/include/qt6 -isystem /usr/include/qt6/QtCore -isystem /usr/lib/qt6/mkspecs/linux-g++ -isystem /usr/include/qt6/QtGui -std=gnu++17 -mno-direct-extern-access -o CMakeFiles/qpainter_demo.dir/qpainter_demo_autogen/mocs_compilation.cpp.o -c /home/Koni/Mycode/Cpprgram/code/build/qpainter/qpainter_demo_autogen/mocs_compilation.cpp",
+  "file": "/home/Koni/Mycode/Cpprgram/code/build/qpainter/qpainter_demo_autogen/mocs_compilation.cpp",
+  "output": "qpainter/CMakeFiles/qpainter_demo.dir/qpainter_demo_autogen/mocs_compilation.cpp.o"
+},
+{
+  "directory": "/home/Koni/Mycode/Cpprgram/code/build/qpainter",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/home/Koni/Mycode/Cpprgram/code/build/qpainter/qpainter_demo_autogen/include -isystem /usr/include/qt6/QtWidgets -isystem /usr/include/qt6 -isystem /usr/include/qt6/QtCore -isystem /usr/lib/qt6/mkspecs/linux-g++ -isystem /usr/include/qt6/QtGui -std=gnu++17 -mno-direct-extern-access -o CMakeFiles/qpainter_demo.dir/main.cpp.o -c /home/Koni/Mycode/Cpprgram/code/qpainter/main.cpp",
+  "file": "/home/Koni/Mycode/Cpprgram/code/qpainter/main.cpp",
+  "output": "qpainter/CMakeFiles/qpainter_demo.dir/main.cpp.o"
+},
+{
+  "directory": "/home/Koni/Mycode/Cpprgram/code/build/qpainter",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/home/Koni/Mycode/Cpprgram/code/build/qpainter/qpainter_demo_autogen/include -isystem /usr/include/qt6/QtWidgets -isystem /usr/include/qt6 -isystem /usr/include/qt6/QtCore -isystem /usr/lib/qt6/mkspecs/linux-g++ -isystem /usr/include/qt6/QtGui -std=gnu++17 -mno-direct-extern-access -o CMakeFiles/qpainter_demo.dir/custom_gauge.cpp.o -c /home/Koni/Mycode/Cpprgram/code/qpainter/custom_gauge.cpp",
+  "file": "/home/Koni/Mycode/Cpprgram/code/qpainter/custom_gauge.cpp",
+  "output": "qpainter/CMakeFiles/qpainter_demo.dir/custom_gauge.cpp.o"
 }
 ]

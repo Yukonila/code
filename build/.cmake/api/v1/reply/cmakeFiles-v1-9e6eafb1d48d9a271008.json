@@ -2645,6 +2645,47 @@
 			"path" : "/usr/lib/cmake/Qt6PrintSupport/Qt6PrintSupportVersionlessAliasTargets.cmake"
 		},
 		{
+			"isExternal" : true,
+			"path" : "/usr/lib/cmake/Qt6Mqtt/Qt6MqttConfigVersion.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/cmake/Qt6Mqtt/Qt6MqttConfigVersionImpl.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/cmake/Qt6Mqtt/Qt6MqttConfig.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake/Modules/CMakeFindDependencyMacro.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/cmake/Qt6Mqtt/Qt6MqttDependencies.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/cmake/Qt6Mqtt/Qt6MqttTargetsPrecheck.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/cmake/Qt6Mqtt/Qt6MqttTargets.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/cmake/Qt6Mqtt/Qt6MqttTargets-relwithdebinfo.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/cmake/Qt6Mqtt/Qt6MqttAdditionalTargetInfo.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/cmake/Qt6Mqtt/Qt6MqttVersionlessAliasTargets.cmake"
+		},
+		{
 			"path" : "thread/CMakeLists.txt"
 		},
 		{
@@ -2652,6 +2693,12 @@
 		},
 		{
 			"path" : "modbus_tcp/CMakeLists.txt"
+		},
+		{
+			"path" : "mqtt/CMakeLists.txt"
+		},
+		{
+			"path" : "qpainter/CMakeLists.txt"
 		}
 	],
 	"kind" : "cmakeFiles",

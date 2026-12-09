@@ -7522,3 +7522,128 @@ events:
         - "/usr/pkg"
         - "/opt"
 ...
+
+---
+events:
+  -
+    kind: "find_package-v1"
+    backtrace:
+      - "/usr/lib/cmake/Qt6/Qt6Config.cmake:225 (find_package)"
+      - "CMakeLists.txt:14 (find_package)"
+    name: "Qt6Mqtt"
+    configs:
+      -
+        filename: "Qt6Mqtt.cps"
+        kind: "cps"
+      -
+        filename: "qt6mqtt.cps"
+        kind: "cps"
+      -
+        filename: "Qt6MqttConfig.cmake"
+        kind: "cmake"
+      -
+        filename: "qt6mqtt-config.cmake"
+        kind: "cmake"
+    version_request:
+      exact: false
+    settings:
+      required: "optional"
+      quiet: false
+      global: false
+      policy_scope: true
+      bypass_provider: false
+      names:
+        - "Qt6Mqtt"
+      search_paths:
+        - "/usr/lib/cmake"
+      path_suffixes:
+        - ""
+      paths:
+        CMAKE_FIND_USE_CMAKE_PATH: false
+        CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+        CMAKE_FIND_USE_INSTALL_PREFIX: true
+        CMAKE_FIND_USE_PACKAGE_ROOT_PATH: true
+        CMAKE_FIND_USE_CMAKE_PACKAGE_REGISTRY: true
+        CMAKE_FIND_USE_SYSTEM_PACKAGE_REGISTRY: true
+        CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
+    candidates:
+      -
+        path: "/home/Koni/Mycode/Cpprgram/code/build/CMakeFiles/pkgRedirects/Qt6MqttConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/Koni/Mycode/Cpprgram/code/build/CMakeFiles/pkgRedirects/qt6mqtt-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/home/Koni/Mycode/Cpprgram/code/build/CMakeFiles/pkgRedirects/lib/cps/Qt6Mqtt.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/Koni/Mycode/Cpprgram/code/build/CMakeFiles/pkgRedirects/lib/cps/qt6mqtt.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/Koni/Mycode/Cpprgram/code/build/CMakeFiles/pkgRedirects/share/cps/Qt6Mqtt.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/home/Koni/Mycode/Cpprgram/code/build/CMakeFiles/pkgRedirects/share/cps/qt6mqtt.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/usr/lib/cmake/Qt6MqttConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/lib/cmake/qt6mqtt-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/lib/cmake/Qt6MqttPrivate/Qt6MqttConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/lib/cmake/Qt6MqttPrivate/qt6mqtt-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+    found:
+      path: "/usr/lib/cmake/Qt6Mqtt/Qt6MqttConfig.cmake"
+      mode: "config"
+      version: "6.12.1"
+    search_context:
+      ENV{PATH}:
+        - "/home/Koni/.npm-global/bin"
+        - "/usr/bin"
+        - "/home/Koni/.nix-profile/bin"
+        - "/etc/profiles/per-user/Koni/bin"
+        - "/home/Koni/.npm-global/bin"
+        - "/usr/bin"
+        - "/home/Koni/.local/bin"
+        - "/home/Koni/.local/share/pnpm/bin"
+        - "/home/Koni/.npm-global/bin"
+        - "/usr/bin"
+        - "/home/Koni/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/flatpak/exports/bin"
+        - "/usr/lib/jvm/default/bin"
+        - "/usr/bin/site_perl"
+        - "/usr/bin/vendor_perl"
+        - "/usr/bin/core_perl"
+        - "/home/Koni/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/usr/share/code/bin/copilot-shim"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+...

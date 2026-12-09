@@ -4,7 +4,9 @@
 		"/home/Koni/Mycode/Cpprgram/code/build/cmake_install.cmake",
 		"/home/Koni/Mycode/Cpprgram/code/build/thread/cmake_install.cmake",
 		"/home/Koni/Mycode/Cpprgram/code/build/modbus_rtu/cmake_install.cmake",
-		"/home/Koni/Mycode/Cpprgram/code/build/modbus_tcp/cmake_install.cmake"
+		"/home/Koni/Mycode/Cpprgram/code/build/modbus_tcp/cmake_install.cmake",
+		"/home/Koni/Mycode/Cpprgram/code/build/mqtt/cmake_install.cmake",
+		"/home/Koni/Mycode/Cpprgram/code/build/qpainter/cmake_install.cmake"
 	],
 	"Parallel" : false
 }

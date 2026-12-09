@@ -15,3 +15,13 @@
 /home/Koni/Mycode/Cpprgram/code/build/modbus_tcp/CMakeFiles/rebuild_cache.dir
 /home/Koni/Mycode/Cpprgram/code/build/modbus_tcp/CMakeFiles/modbus_tcp_demo_autogen_timestamp_deps.dir
 /home/Koni/Mycode/Cpprgram/code/build/modbus_tcp/CMakeFiles/modbus_tcp_demo_autogen.dir
+/home/Koni/Mycode/Cpprgram/code/build/mqtt/CMakeFiles/mqtt_demo.dir
+/home/Koni/Mycode/Cpprgram/code/build/mqtt/CMakeFiles/edit_cache.dir
+/home/Koni/Mycode/Cpprgram/code/build/mqtt/CMakeFiles/rebuild_cache.dir
+/home/Koni/Mycode/Cpprgram/code/build/mqtt/CMakeFiles/mqtt_demo_autogen_timestamp_deps.dir
+/home/Koni/Mycode/Cpprgram/code/build/mqtt/CMakeFiles/mqtt_demo_autogen.dir
+/home/Koni/Mycode/Cpprgram/code/build/qpainter/CMakeFiles/qpainter_demo.dir
+/home/Koni/Mycode/Cpprgram/code/build/qpainter/CMakeFiles/edit_cache.dir
+/home/Koni/Mycode/Cpprgram/code/build/qpainter/CMakeFiles/rebuild_cache.dir
+/home/Koni/Mycode/Cpprgram/code/build/qpainter/CMakeFiles/qpainter_demo_autogen_timestamp_deps.dir
+/home/Koni/Mycode/Cpprgram/code/build/qpainter/CMakeFiles/qpainter_demo_autogen.dir

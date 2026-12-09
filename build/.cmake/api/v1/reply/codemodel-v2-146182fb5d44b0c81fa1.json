@@ -111,6 +111,13 @@
 				},
 				{
 					"directoryIndex" : 0,
+					"id" : "Qt6::Mqtt::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Qt6__Mqtt-a9762c9a748ad64a8a27.json",
+					"name" : "Qt6::Mqtt",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
 					"id" : "Qt6::Network::@6890427a1f51a3e7e1df",
 					"jsonFile" : "target-Qt6__Network-b06f8a854ea6d2ce30ab.json",
 					"name" : "Qt6::Network",
@@ -1025,14 +1032,17 @@
 						123,
 						124,
 						125,
-						126
+						126,
+						127
 					],
 					"build" : ".",
 					"childIndexes" : 
 					[
 						1,
 						2,
-						3
+						3,
+						4,
+						5
 					],
 					"jsonFile" : "directory-.-c0864588125d49672f2a.json",
 					"minimumCMakeVersion" : 
@@ -1054,9 +1064,9 @@
 					"source" : "thread",
 					"targetIndexes" : 
 					[
-						6,
-						7,
-						8
+						12,
+						13,
+						14
 					]
 				},
 				{
@@ -1091,6 +1101,40 @@
 						3,
 						4,
 						5
+					]
+				},
+				{
+					"build" : "mqtt",
+					"jsonFile" : "directory-mqtt-a2001c73b025899c403d.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "mqtt",
+					"targetIndexes" : 
+					[
+						6,
+						7,
+						8
+					]
+				},
+				{
+					"build" : "qpainter",
+					"jsonFile" : "directory-qpainter-6b3fb83018c40eb75767.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "qpainter",
+					"targetIndexes" : 
+					[
+						9,
+						10,
+						11
 					]
 				}
 			],
@@ -1226,14 +1270,17 @@
 						123,
 						124,
 						125,
-						126
+						126,
+						127
 					],
 					"directoryIndexes" : 
 					[
 						0,
 						1,
 						2,
-						3
+						3,
+						4,
+						5
 					],
 					"name" : "QtLearningRepo",
 					"targetIndexes" : 
@@ -1246,7 +1293,13 @@
 						5,
 						6,
 						7,
-						8
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14
 					]
 				}
 			],
@@ -1292,6 +1345,48 @@
 					"id" : "modbus_tcp_demo_autogen_timestamp_deps::@9078a520556a29246c74",
 					"jsonFile" : "target-modbus_tcp_demo_autogen_timestamp_deps-1cd1e0e8b0b1000dae8e.json",
 					"name" : "modbus_tcp_demo_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "mqtt_demo::@d18d2ed7e2aa5dd04d82",
+					"jsonFile" : "target-mqtt_demo-981f99be3a1259713eab.json",
+					"name" : "mqtt_demo",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "mqtt_demo_autogen::@d18d2ed7e2aa5dd04d82",
+					"jsonFile" : "target-mqtt_demo_autogen-b50fabf653b8dee901c5.json",
+					"name" : "mqtt_demo_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "mqtt_demo_autogen_timestamp_deps::@d18d2ed7e2aa5dd04d82",
+					"jsonFile" : "target-mqtt_demo_autogen_timestamp_deps-0d8ad24523198448ec04.json",
+					"name" : "mqtt_demo_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 5,
+					"id" : "qpainter_demo::@cd18c5172ba07cd0301c",
+					"jsonFile" : "target-qpainter_demo-d7358ce60a7a85adaa9e.json",
+					"name" : "qpainter_demo",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 5,
+					"id" : "qpainter_demo_autogen::@cd18c5172ba07cd0301c",
+					"jsonFile" : "target-qpainter_demo_autogen-92c38d5dfa37e7f5de7e.json",
+					"name" : "qpainter_demo_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 5,
+					"id" : "qpainter_demo_autogen_timestamp_deps::@cd18c5172ba07cd0301c",
+					"jsonFile" : "target-qpainter_demo_autogen_timestamp_deps-cd67f21872e4ed812fcc.json",
+					"name" : "qpainter_demo_autogen_timestamp_deps",
 					"projectIndex" : 0
 				},
 				{

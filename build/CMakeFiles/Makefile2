@@ -66,24 +66,32 @@ CMAKE_BINARY_DIR = /home/Koni/Mycode/Cpprgram/code/build
 all: thread/all
 all: modbus_rtu/all
 all: modbus_tcp/all
+all: mqtt/all
+all: qpainter/all
 .PHONY : all
 
 # The main recursive "codegen" target.
 codegen: thread/codegen
 codegen: modbus_rtu/codegen
 codegen: modbus_tcp/codegen
+codegen: mqtt/codegen
+codegen: qpainter/codegen
 .PHONY : codegen
 
 # The main recursive "preinstall" target.
 preinstall: thread/preinstall
 preinstall: modbus_rtu/preinstall
 preinstall: modbus_tcp/preinstall
+preinstall: mqtt/preinstall
+preinstall: qpainter/preinstall
 .PHONY : preinstall
 
 # The main recursive "clean" target.
 clean: thread/clean
 clean: modbus_rtu/clean
 clean: modbus_tcp/clean
+clean: mqtt/clean
+clean: qpainter/clean
 .PHONY : clean
 
 #=============================================================================
@@ -129,6 +137,48 @@ modbus_tcp/clean: modbus_tcp/CMakeFiles/modbus_tcp_demo_autogen.dir/clean
 .PHONY : modbus_tcp/clean
 
 #=============================================================================
+# Directory level rules for directory mqtt
+
+# Recursive "all" directory target.
+mqtt/all: mqtt/CMakeFiles/mqtt_demo.dir/all
+.PHONY : mqtt/all
+
+# Recursive "codegen" directory target.
+mqtt/codegen: mqtt/CMakeFiles/mqtt_demo.dir/codegen
+.PHONY : mqtt/codegen
+
+# Recursive "preinstall" directory target.
+mqtt/preinstall:
+.PHONY : mqtt/preinstall
+
+# Recursive "clean" directory target.
+mqtt/clean: mqtt/CMakeFiles/mqtt_demo.dir/clean
+mqtt/clean: mqtt/CMakeFiles/mqtt_demo_autogen_timestamp_deps.dir/clean
+mqtt/clean: mqtt/CMakeFiles/mqtt_demo_autogen.dir/clean
+.PHONY : mqtt/clean
+
+#=============================================================================
+# Directory level rules for directory qpainter
+
+# Recursive "all" directory target.
+qpainter/all: qpainter/CMakeFiles/qpainter_demo.dir/all
+.PHONY : qpainter/all
+
+# Recursive "codegen" directory target.
+qpainter/codegen: qpainter/CMakeFiles/qpainter_demo.dir/codegen
+.PHONY : qpainter/codegen
+
+# Recursive "preinstall" directory target.
+qpainter/preinstall:
+.PHONY : qpainter/preinstall
+
+# Recursive "clean" directory target.
+qpainter/clean: qpainter/CMakeFiles/qpainter_demo.dir/clean
+qpainter/clean: qpainter/CMakeFiles/qpainter_demo_autogen_timestamp_deps.dir/clean
+qpainter/clean: qpainter/CMakeFiles/qpainter_demo_autogen.dir/clean
+.PHONY : qpainter/clean
+
+#=============================================================================
 # Directory level rules for directory thread
 
 # Recursive "all" directory target.
@@ -157,7 +207,7 @@ thread/CMakeFiles/qthread_demo.dir/all: thread/CMakeFiles/qthread_demo_autogen_t
 thread/CMakeFiles/qthread_demo.dir/all: thread/CMakeFiles/qthread_demo_autogen.dir/all
 	$(MAKE) $(MAKESILENT) -f thread/CMakeFiles/qthread_demo.dir/build.make thread/CMakeFiles/qthread_demo.dir/depend
 	$(MAKE) $(MAKESILENT) -f thread/CMakeFiles/qthread_demo.dir/build.make thread/CMakeFiles/qthread_demo.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/Koni/Mycode/Cpprgram/code/build/CMakeFiles --progress-num=14,15,16,17,18 "Built target qthread_demo"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/Koni/Mycode/Cpprgram/code/build/CMakeFiles --progress-num=26,27,28,29,30 "Built target qthread_demo"
 .PHONY : thread/CMakeFiles/qthread_demo.dir/all
 
 # Build rule for subdir invocation for target.
@@ -174,7 +224,7 @@ qthread_demo: thread/CMakeFiles/qthread_demo.dir/rule
 # codegen rule for target.
 thread/CMakeFiles/qthread_demo.dir/codegen: thread/CMakeFiles/qthread_demo_autogen_timestamp_deps.dir/codegen
 	$(MAKE) $(MAKESILENT) -f thread/CMakeFiles/qthread_demo.dir/build.make thread/CMakeFiles/qthread_demo.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/Koni/Mycode/Cpprgram/code/build/CMakeFiles --progress-num=14,15,16,17,18 "Finished codegen for target qthread_demo"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/Koni/Mycode/Cpprgram/code/build/CMakeFiles --progress-num=26,27,28,29,30 "Finished codegen for target qthread_demo"
 .PHONY : thread/CMakeFiles/qthread_demo.dir/codegen
 
 # clean rule for target.
@@ -221,7 +271,7 @@ thread/CMakeFiles/qthread_demo_autogen_timestamp_deps.dir/clean:
 thread/CMakeFiles/qthread_demo_autogen.dir/all: thread/CMakeFiles/qthread_demo_autogen_timestamp_deps.dir/all
 	$(MAKE) $(MAKESILENT) -f thread/CMakeFiles/qthread_demo_autogen.dir/build.make thread/CMakeFiles/qthread_demo_autogen.dir/depend
 	$(MAKE) $(MAKESILENT) -f thread/CMakeFiles/qthread_demo_autogen.dir/build.make thread/CMakeFiles/qthread_demo_autogen.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/Koni/Mycode/Cpprgram/code/build/CMakeFiles --progress-num=19 "Built target qthread_demo_autogen"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/Koni/Mycode/Cpprgram/code/build/CMakeFiles --progress-num=31 "Built target qthread_demo_autogen"
 .PHONY : thread/CMakeFiles/qthread_demo_autogen.dir/all
 
 # Build rule for subdir invocation for target.
@@ -238,7 +288,7 @@ qthread_demo_autogen: thread/CMakeFiles/qthread_demo_autogen.dir/rule
 # codegen rule for target.
 thread/CMakeFiles/qthread_demo_autogen.dir/codegen: thread/CMakeFiles/qthread_demo_autogen_timestamp_deps.dir/codegen
 	$(MAKE) $(MAKESILENT) -f thread/CMakeFiles/qthread_demo_autogen.dir/build.make thread/CMakeFiles/qthread_demo_autogen.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/Koni/Mycode/Cpprgram/code/build/CMakeFiles --progress-num=19 "Finished codegen for target qthread_demo_autogen"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/Koni/Mycode/Cpprgram/code/build/CMakeFiles --progress-num=31 "Finished codegen for target qthread_demo_autogen"
 .PHONY : thread/CMakeFiles/qthread_demo_autogen.dir/codegen
 
 # clean rule for target.
@@ -439,6 +489,200 @@ modbus_tcp/CMakeFiles/modbus_tcp_demo_autogen.dir/codegen: modbus_tcp/CMakeFiles
 modbus_tcp/CMakeFiles/modbus_tcp_demo_autogen.dir/clean:
 	$(MAKE) $(MAKESILENT) -f modbus_tcp/CMakeFiles/modbus_tcp_demo_autogen.dir/build.make modbus_tcp/CMakeFiles/modbus_tcp_demo_autogen.dir/clean
 .PHONY : modbus_tcp/CMakeFiles/modbus_tcp_demo_autogen.dir/clean
+
+#=============================================================================
+# Target rules for target mqtt/CMakeFiles/mqtt_demo.dir
+
+# All Build rule for target.
+mqtt/CMakeFiles/mqtt_demo.dir/all: mqtt/CMakeFiles/mqtt_demo_autogen_timestamp_deps.dir/all
+mqtt/CMakeFiles/mqtt_demo.dir/all: mqtt/CMakeFiles/mqtt_demo_autogen.dir/all
+	$(MAKE) $(MAKESILENT) -f mqtt/CMakeFiles/mqtt_demo.dir/build.make mqtt/CMakeFiles/mqtt_demo.dir/depend
+	$(MAKE) $(MAKESILENT) -f mqtt/CMakeFiles/mqtt_demo.dir/build.make mqtt/CMakeFiles/mqtt_demo.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/Koni/Mycode/Cpprgram/code/build/CMakeFiles --progress-num=14,15,16,17,18 "Built target mqtt_demo"
+.PHONY : mqtt/CMakeFiles/mqtt_demo.dir/all
+
+# Build rule for subdir invocation for target.
+mqtt/CMakeFiles/mqtt_demo.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/Koni/Mycode/Cpprgram/code/build/CMakeFiles 6
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 mqtt/CMakeFiles/mqtt_demo.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/Koni/Mycode/Cpprgram/code/build/CMakeFiles 0
+.PHONY : mqtt/CMakeFiles/mqtt_demo.dir/rule
+
+# Convenience name for target.
+mqtt_demo: mqtt/CMakeFiles/mqtt_demo.dir/rule
+.PHONY : mqtt_demo
+
+# codegen rule for target.
+mqtt/CMakeFiles/mqtt_demo.dir/codegen: mqtt/CMakeFiles/mqtt_demo_autogen_timestamp_deps.dir/codegen
+	$(MAKE) $(MAKESILENT) -f mqtt/CMakeFiles/mqtt_demo.dir/build.make mqtt/CMakeFiles/mqtt_demo.dir/codegen
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/Koni/Mycode/Cpprgram/code/build/CMakeFiles --progress-num=14,15,16,17,18 "Finished codegen for target mqtt_demo"
+.PHONY : mqtt/CMakeFiles/mqtt_demo.dir/codegen
+
+# clean rule for target.
+mqtt/CMakeFiles/mqtt_demo.dir/clean:
+	$(MAKE) $(MAKESILENT) -f mqtt/CMakeFiles/mqtt_demo.dir/build.make mqtt/CMakeFiles/mqtt_demo.dir/clean
+.PHONY : mqtt/CMakeFiles/mqtt_demo.dir/clean
+
+#=============================================================================
+# Target rules for target mqtt/CMakeFiles/mqtt_demo_autogen_timestamp_deps.dir
+
+# All Build rule for target.
+mqtt/CMakeFiles/mqtt_demo_autogen_timestamp_deps.dir/all:
+	$(MAKE) $(MAKESILENT) -f mqtt/CMakeFiles/mqtt_demo_autogen_timestamp_deps.dir/build.make mqtt/CMakeFiles/mqtt_demo_autogen_timestamp_deps.dir/depend
+	$(MAKE) $(MAKESILENT) -f mqtt/CMakeFiles/mqtt_demo_autogen_timestamp_deps.dir/build.make mqtt/CMakeFiles/mqtt_demo_autogen_timestamp_deps.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/Koni/Mycode/Cpprgram/code/build/CMakeFiles --progress-num= "Built target mqtt_demo_autogen_timestamp_deps"
+.PHONY : mqtt/CMakeFiles/mqtt_demo_autogen_timestamp_deps.dir/all
+
+# Build rule for subdir invocation for target.
+mqtt/CMakeFiles/mqtt_demo_autogen_timestamp_deps.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/Koni/Mycode/Cpprgram/code/build/CMakeFiles 0
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 mqtt/CMakeFiles/mqtt_demo_autogen_timestamp_deps.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/Koni/Mycode/Cpprgram/code/build/CMakeFiles 0
+.PHONY : mqtt/CMakeFiles/mqtt_demo_autogen_timestamp_deps.dir/rule
+
+# Convenience name for target.
+mqtt_demo_autogen_timestamp_deps: mqtt/CMakeFiles/mqtt_demo_autogen_timestamp_deps.dir/rule
+.PHONY : mqtt_demo_autogen_timestamp_deps
+
+# codegen rule for target.
+mqtt/CMakeFiles/mqtt_demo_autogen_timestamp_deps.dir/codegen:
+	$(MAKE) $(MAKESILENT) -f mqtt/CMakeFiles/mqtt_demo_autogen_timestamp_deps.dir/build.make mqtt/CMakeFiles/mqtt_demo_autogen_timestamp_deps.dir/codegen
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/Koni/Mycode/Cpprgram/code/build/CMakeFiles --progress-num= "Finished codegen for target mqtt_demo_autogen_timestamp_deps"
+.PHONY : mqtt/CMakeFiles/mqtt_demo_autogen_timestamp_deps.dir/codegen
+
+# clean rule for target.
+mqtt/CMakeFiles/mqtt_demo_autogen_timestamp_deps.dir/clean:
+	$(MAKE) $(MAKESILENT) -f mqtt/CMakeFiles/mqtt_demo_autogen_timestamp_deps.dir/build.make mqtt/CMakeFiles/mqtt_demo_autogen_timestamp_deps.dir/clean
+.PHONY : mqtt/CMakeFiles/mqtt_demo_autogen_timestamp_deps.dir/clean
+
+#=============================================================================
+# Target rules for target mqtt/CMakeFiles/mqtt_demo_autogen.dir
+
+# All Build rule for target.
+mqtt/CMakeFiles/mqtt_demo_autogen.dir/all: mqtt/CMakeFiles/mqtt_demo_autogen_timestamp_deps.dir/all
+	$(MAKE) $(MAKESILENT) -f mqtt/CMakeFiles/mqtt_demo_autogen.dir/build.make mqtt/CMakeFiles/mqtt_demo_autogen.dir/depend
+	$(MAKE) $(MAKESILENT) -f mqtt/CMakeFiles/mqtt_demo_autogen.dir/build.make mqtt/CMakeFiles/mqtt_demo_autogen.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/Koni/Mycode/Cpprgram/code/build/CMakeFiles --progress-num=19 "Built target mqtt_demo_autogen"
+.PHONY : mqtt/CMakeFiles/mqtt_demo_autogen.dir/all
+
+# Build rule for subdir invocation for target.
+mqtt/CMakeFiles/mqtt_demo_autogen.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/Koni/Mycode/Cpprgram/code/build/CMakeFiles 1
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 mqtt/CMakeFiles/mqtt_demo_autogen.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/Koni/Mycode/Cpprgram/code/build/CMakeFiles 0
+.PHONY : mqtt/CMakeFiles/mqtt_demo_autogen.dir/rule
+
+# Convenience name for target.
+mqtt_demo_autogen: mqtt/CMakeFiles/mqtt_demo_autogen.dir/rule
+.PHONY : mqtt_demo_autogen
+
+# codegen rule for target.
+mqtt/CMakeFiles/mqtt_demo_autogen.dir/codegen: mqtt/CMakeFiles/mqtt_demo_autogen_timestamp_deps.dir/codegen
+	$(MAKE) $(MAKESILENT) -f mqtt/CMakeFiles/mqtt_demo_autogen.dir/build.make mqtt/CMakeFiles/mqtt_demo_autogen.dir/codegen
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/Koni/Mycode/Cpprgram/code/build/CMakeFiles --progress-num=19 "Finished codegen for target mqtt_demo_autogen"
+.PHONY : mqtt/CMakeFiles/mqtt_demo_autogen.dir/codegen
+
+# clean rule for target.
+mqtt/CMakeFiles/mqtt_demo_autogen.dir/clean:
+	$(MAKE) $(MAKESILENT) -f mqtt/CMakeFiles/mqtt_demo_autogen.dir/build.make mqtt/CMakeFiles/mqtt_demo_autogen.dir/clean
+.PHONY : mqtt/CMakeFiles/mqtt_demo_autogen.dir/clean
+
+#=============================================================================
+# Target rules for target qpainter/CMakeFiles/qpainter_demo.dir
+
+# All Build rule for target.
+qpainter/CMakeFiles/qpainter_demo.dir/all: qpainter/CMakeFiles/qpainter_demo_autogen_timestamp_deps.dir/all
+qpainter/CMakeFiles/qpainter_demo.dir/all: qpainter/CMakeFiles/qpainter_demo_autogen.dir/all
+	$(MAKE) $(MAKESILENT) -f qpainter/CMakeFiles/qpainter_demo.dir/build.make qpainter/CMakeFiles/qpainter_demo.dir/depend
+	$(MAKE) $(MAKESILENT) -f qpainter/CMakeFiles/qpainter_demo.dir/build.make qpainter/CMakeFiles/qpainter_demo.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/Koni/Mycode/Cpprgram/code/build/CMakeFiles --progress-num=20,21,22,23,24 "Built target qpainter_demo"
+.PHONY : qpainter/CMakeFiles/qpainter_demo.dir/all
+
+# Build rule for subdir invocation for target.
+qpainter/CMakeFiles/qpainter_demo.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/Koni/Mycode/Cpprgram/code/build/CMakeFiles 6
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 qpainter/CMakeFiles/qpainter_demo.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/Koni/Mycode/Cpprgram/code/build/CMakeFiles 0
+.PHONY : qpainter/CMakeFiles/qpainter_demo.dir/rule
+
+# Convenience name for target.
+qpainter_demo: qpainter/CMakeFiles/qpainter_demo.dir/rule
+.PHONY : qpainter_demo
+
+# codegen rule for target.
+qpainter/CMakeFiles/qpainter_demo.dir/codegen: qpainter/CMakeFiles/qpainter_demo_autogen_timestamp_deps.dir/codegen
+	$(MAKE) $(MAKESILENT) -f qpainter/CMakeFiles/qpainter_demo.dir/build.make qpainter/CMakeFiles/qpainter_demo.dir/codegen
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/Koni/Mycode/Cpprgram/code/build/CMakeFiles --progress-num=20,21,22,23,24 "Finished codegen for target qpainter_demo"
+.PHONY : qpainter/CMakeFiles/qpainter_demo.dir/codegen
+
+# clean rule for target.
+qpainter/CMakeFiles/qpainter_demo.dir/clean:
+	$(MAKE) $(MAKESILENT) -f qpainter/CMakeFiles/qpainter_demo.dir/build.make qpainter/CMakeFiles/qpainter_demo.dir/clean
+.PHONY : qpainter/CMakeFiles/qpainter_demo.dir/clean
+
+#=============================================================================
+# Target rules for target qpainter/CMakeFiles/qpainter_demo_autogen_timestamp_deps.dir
+
+# All Build rule for target.
+qpainter/CMakeFiles/qpainter_demo_autogen_timestamp_deps.dir/all:
+	$(MAKE) $(MAKESILENT) -f qpainter/CMakeFiles/qpainter_demo_autogen_timestamp_deps.dir/build.make qpainter/CMakeFiles/qpainter_demo_autogen_timestamp_deps.dir/depend
+	$(MAKE) $(MAKESILENT) -f qpainter/CMakeFiles/qpainter_demo_autogen_timestamp_deps.dir/build.make qpainter/CMakeFiles/qpainter_demo_autogen_timestamp_deps.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/Koni/Mycode/Cpprgram/code/build/CMakeFiles --progress-num= "Built target qpainter_demo_autogen_timestamp_deps"
+.PHONY : qpainter/CMakeFiles/qpainter_demo_autogen_timestamp_deps.dir/all
+
+# Build rule for subdir invocation for target.
+qpainter/CMakeFiles/qpainter_demo_autogen_timestamp_deps.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/Koni/Mycode/Cpprgram/code/build/CMakeFiles 0
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 qpainter/CMakeFiles/qpainter_demo_autogen_timestamp_deps.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/Koni/Mycode/Cpprgram/code/build/CMakeFiles 0
+.PHONY : qpainter/CMakeFiles/qpainter_demo_autogen_timestamp_deps.dir/rule
+
+# Convenience name for target.
+qpainter_demo_autogen_timestamp_deps: qpainter/CMakeFiles/qpainter_demo_autogen_timestamp_deps.dir/rule
+.PHONY : qpainter_demo_autogen_timestamp_deps
+
+# codegen rule for target.
+qpainter/CMakeFiles/qpainter_demo_autogen_timestamp_deps.dir/codegen:
+	$(MAKE) $(MAKESILENT) -f qpainter/CMakeFiles/qpainter_demo_autogen_timestamp_deps.dir/build.make qpainter/CMakeFiles/qpainter_demo_autogen_timestamp_deps.dir/codegen
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/Koni/Mycode/Cpprgram/code/build/CMakeFiles --progress-num= "Finished codegen for target qpainter_demo_autogen_timestamp_deps"
+.PHONY : qpainter/CMakeFiles/qpainter_demo_autogen_timestamp_deps.dir/codegen
+
+# clean rule for target.
+qpainter/CMakeFiles/qpainter_demo_autogen_timestamp_deps.dir/clean:
+	$(MAKE) $(MAKESILENT) -f qpainter/CMakeFiles/qpainter_demo_autogen_timestamp_deps.dir/build.make qpainter/CMakeFiles/qpainter_demo_autogen_timestamp_deps.dir/clean
+.PHONY : qpainter/CMakeFiles/qpainter_demo_autogen_timestamp_deps.dir/clean
+
+#=============================================================================
+# Target rules for target qpainter/CMakeFiles/qpainter_demo_autogen.dir
+
+# All Build rule for target.
+qpainter/CMakeFiles/qpainter_demo_autogen.dir/all: qpainter/CMakeFiles/qpainter_demo_autogen_timestamp_deps.dir/all
+	$(MAKE) $(MAKESILENT) -f qpainter/CMakeFiles/qpainter_demo_autogen.dir/build.make qpainter/CMakeFiles/qpainter_demo_autogen.dir/depend
+	$(MAKE) $(MAKESILENT) -f qpainter/CMakeFiles/qpainter_demo_autogen.dir/build.make qpainter/CMakeFiles/qpainter_demo_autogen.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/Koni/Mycode/Cpprgram/code/build/CMakeFiles --progress-num=25 "Built target qpainter_demo_autogen"
+.PHONY : qpainter/CMakeFiles/qpainter_demo_autogen.dir/all
+
+# Build rule for subdir invocation for target.
+qpainter/CMakeFiles/qpainter_demo_autogen.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/Koni/Mycode/Cpprgram/code/build/CMakeFiles 1
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 qpainter/CMakeFiles/qpainter_demo_autogen.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/Koni/Mycode/Cpprgram/code/build/CMakeFiles 0
+.PHONY : qpainter/CMakeFiles/qpainter_demo_autogen.dir/rule
+
+# Convenience name for target.
+qpainter_demo_autogen: qpainter/CMakeFiles/qpainter_demo_autogen.dir/rule
+.PHONY : qpainter_demo_autogen
+
+# codegen rule for target.
+qpainter/CMakeFiles/qpainter_demo_autogen.dir/codegen: qpainter/CMakeFiles/qpainter_demo_autogen_timestamp_deps.dir/codegen
+	$(MAKE) $(MAKESILENT) -f qpainter/CMakeFiles/qpainter_demo_autogen.dir/build.make qpainter/CMakeFiles/qpainter_demo_autogen.dir/codegen
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/Koni/Mycode/Cpprgram/code/build/CMakeFiles --progress-num=25 "Finished codegen for target qpainter_demo_autogen"
+.PHONY : qpainter/CMakeFiles/qpainter_demo_autogen.dir/codegen
+
+# clean rule for target.
+qpainter/CMakeFiles/qpainter_demo_autogen.dir/clean:
+	$(MAKE) $(MAKESILENT) -f qpainter/CMakeFiles/qpainter_demo_autogen.dir/build.make qpainter/CMakeFiles/qpainter_demo_autogen.dir/clean
+.PHONY : qpainter/CMakeFiles/qpainter_demo_autogen.dir/clean
 
 #=============================================================================
 # Targets to build the dependencies of tests.
